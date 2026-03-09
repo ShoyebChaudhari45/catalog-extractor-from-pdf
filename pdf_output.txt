@@ -1,0 +1,143 @@
+﻿Total pages: 7
+================================================================================
+
+--- PAGE 1 ---
+Noise was founded with the mission to democratize connected lifestyle 
+for consumers. With consumer centricity at its core, the homegrown 
+brand has constantly come up with industry-leading and path-breaking 
+innovations in wearable tech, audio and connected tech.
+Noise makes the latest personal technology accessories available & 
+accessible to young consumers. It has been IndiaÆs No. 1 wearable watch 
+brand for over three years, reinforcing its position as the market leader 
+in this category.
+INHOUSE INNOVATION HUB
+IndiaÆs No.1
+S M A R T W A T C H  B R A N D
+IndiaÆs No.2
+T W S  B R A N D
+Globally No.3
+S M A R T W A T C H  B R A N D
+4.4 STAR
+R A T E D  A P P
+25%+
+M A R K E T  S H A R E  I N
+S M A R T W A T C H  I N  I N D I A
+IndiaÆs No.1 Smartwatch brand
+for 3 years in a row*
+About us
+Noise is IndiaÆs No.1 Wearable Watch Brand for 3 years in a row by IDC 
+Worldwide Wearable Device Tracker and Counterpoint Research, 
+reinforcing its position as the market leader.
+What makes us market leader
+in the smartwatch category?
+Product excellence
+Tech & R&D investment
+Consumer Understanding
+We use design to maximize the perceived value of our products. We 
+deliver far higher quality of products with superior hardware technology
+Invested ahead of time into creating value for customers beyond the 
+device through our NoiseFit App. Development of Noise Labs û in house 
+tech incubator & product launchpad
+Unbeaten understanding of customer needs & requirements. Brand 
+building that resonates with the target segment
+*IDC WORLDWIDE QUARTERLY WEARABLE DEVICE TRACKER, 2Q24
+Corporate Sales
+Product Catalogue
+.  .  .
+
+================================================================================
+
+--- PAGE 2 ---
+NoiseFit App
+When you choose Noise, 
+you choose a connected 
+world of great things. 
+Unlock the best of fitness 
+and health with our 
+NoiseFit app, loaded with 
+the best features you could 
+ask for.
+1M+
+20M+
+8M+
+4.4
+Daily
+active users
+App
+downloads
+Monthly
+active users
+Rated on
+Playstore
+Smart dashboard
+Stay in sync with your health, fitness and overall activity statistics 
+presented in one easy dashboard
+Community fitness
+Make fitness fun by inviting your friends and family and compete with 
+them in interesting challenges
+Multiple watch faces
+Express yourself with numerous customizable and cloud-based
+watch faces
+Cover story in Entrepreneur 
+Magazine, featuring Amit 
+Khatri, Cofounder, Noise
+Forbes India Leadership Award
+winning brand profiling story in March 
+2023 edition (featuring Cofounders 
+Amit Khatri & Gaurav Khatri)
+Cofounder, Amit Khatri featured
+in the Forbes India cover
+alongside the winners of Forbes
+India leadership Award 2023
+Noise's journey featured
+in Forbes Cover story,
+featuring Cofounders
+Amit Khatri & Gaurav Khatri
+Noise felicitated with 
+'Bootstrapped Hero'
+title at Forbes India 
+leadership Award 2023
+Noise awarded as the 
+'Bootstrap Champ' at 
+industry's prestigious
+The Economic Times 
+Startup Awards 2022
+Awards &
+Recognition
+
+================================================================================
+
+--- PAGE 3 ---
+python : Traceback (most 
+recent call last):
+At line:1 char:1
++ python extract_text.py 2>&1 
+| Out-File -FilePath 
+"pdf_output.txt" -En ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : 
+    NotSpecified: (Traceback  
+   (most recent call last):   
+ :String) [], RemoteExcept    
+ion
+    + FullyQualifiedErrorId : 
+    NativeCommandError
+ 
+  File "C:\Shoyeb\code\catalog
+\extract_text.py", line 15, 
+in <module>
+    print(text)
+  File "C:\Users\DELL6\AppData
+\Local\Programs\Python\Python3
+12\Lib\encodings\cp1252.py", 
+line 19, in encode
+    return codecs.charmap_enco
+de(input,self.errors,encoding_
+table)[0]
+           ^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^
+UnicodeEncodeError: 'charmap' 
+codec can't encode character 
+'\u20b9' in position 30: 
+character maps to <undefined>

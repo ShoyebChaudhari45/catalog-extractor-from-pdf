@@ -1,0 +1,425 @@
+[
+  {
+    "id": 1,
+    "name": "ColorFit Pulse Grand 3",
+    "mrp": "₹6999",
+    "category": "Smartwatch",
+    "description": "1.85\" TFT display | BT calling | 150+ watch faces | Multiple sports modes | Noise Health Suite™",
+    "page": 3,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 2,
+    "name": "NoiseFit Halo Plus",
+    "mrp": "₹8999",
+    "category": "Smartwatch",
+    "description": "1.46\" AMOLED display | Metallic build | BT calling | 100+ watch faces | 100 sports modes",
+    "page": 3,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 3,
+    "name": "NoiseFit Twist Go",
+    "mrp": "₹4999",
+    "category": "Smartwatch",
+    "description": "1.39\" HD display | Sleek metallic build dial | BT calling | 100+ sports mode | 100+ watch faces",
+    "page": 3,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 4,
+    "name": "NoiseFit Halo",
+    "mrp": "₹7999",
+    "category": "Smartwatch",
+    "description": "1.43\" AMOLED display | Metallic build | Noise Health Suite™ | Gesture control | Always On display",
+    "page": 3,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 5,
+    "name": "ColorFit Vision 3 Elite",
+    "mrp": "₹8999",
+    "category": "Smartwatch",
+    "description": "1.96\" AMOLED display | Metallic build | Functional crown | 150+ watch faces | 100+ sports modes",
+    "page": 3,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 6,
+    "name": "ColorFit Vision 3",
+    "mrp": "₹7999",
+    "category": "Smartwatch",
+    "description": "1.96\" AMOLED display | Functional crown | BT calling | 150+ watch faces | 100+ sports modes",
+    "page": 3,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 7,
+    "name": "ColorFit Victor 2",
+    "mrp": "₹7999",
+    "category": "Smartwatch",
+    "description": "1.96\" AMOLED display | Metallic dial | Functional crown | 100+ Sports mode | Noise Health Suite™",
+    "page": 3,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 8,
+    "name": "NoiseFit Twist Go Elite",
+    "mrp": "₹5999",
+    "category": "Smartwatch",
+    "description": "1.39\" HD display | Premium metal strap | Sleek metallic dial | BT calling | 100+ watch faces",
+    "page": 3,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 9,
+    "name": "ColorFit Pulse 2 Pro Elite",
+    "mrp": "₹6999",
+    "category": "Smartwatch",
+    "description": "1.8\" HD display | Metallic body | BT calling | 100+ watch faces | AI voice assistance",
+    "page": 3,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 10,
+    "name": "ColorFit Pulse 2 Pro",
+    "mrp": "₹5999",
+    "category": "Smartwatch",
+    "description": "1.8\" HD display | Metallic body | BT calling | 100+ watch faces | AI voice assistance",
+    "page": 3,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 11,
+    "name": "NoiseFit Twist 2",
+    "mrp": "₹6999",
+    "category": "Smartwatch",
+    "description": "1.43\" AMOLED display | AI create & AI search | Stainless steel back | BT calling | Noise Health Suite™",
+    "page": 3,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 12,
+    "name": "ColorFit Pro 5",
+    "mrp": "₹8999",
+    "category": "Smartwatch",
+    "description": "1.85\" AMOLED display | Metallic build | Functional crown | DIY watch faces | SOS feature",
+    "page": 4,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 13,
+    "name": "NoiseFit Halo 2",
+    "mrp": "₹6999",
+    "category": "Smartwatch",
+    "description": "1.43\" AMOLED display | Rotating bezel | Calendar & calculator | Noise Health Suite™ | Customizable transition effect",
+    "page": 4,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 14,
+    "name": "ColorFit Pro 5 Elite",
+    "mrp": "₹9999",
+    "category": "Smartwatch",
+    "description": "1.85\" AMOLED display | Limited edition mesh metal strap | Noise Health Suite™ | SOS feature | DIY watch faces",
+    "page": 4,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 15,
+    "name": "ColorFit Pro 5 Max",
+    "mrp": "₹9999",
+    "category": "Smartwatch",
+    "description": "1.96\" AMOLED display | Quick health report | Detailed workout analysis | SOS feature | DIY watch faces",
+    "page": 4,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 16,
+    "name": "NoiseFit Diva",
+    "mrp": "₹5999",
+    "category": "Smartwatch",
+    "description": "1.1\" AMOLED display | Metallic build | BT calling | Diamond cut dial | Female cycle tracker",
+    "page": 4,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 17,
+    "name": "ColorFit Pro 5 Max Elite",
+    "mrp": "₹10999",
+    "category": "Smartwatch",
+    "description": "1.96\" AMOLED display | Limited edition metal strap | Detailed workout analysis | DIY & dynamic watch faces | SOS feature",
+    "page": 4,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 18,
+    "name": "ColorFit Pro 6",
+    "mrp": "₹8999",
+    "category": "Smartwatch",
+    "description": "1.85\" AMOLED display | AI companion | AI watchfaces | EN1 Processor | Emergency SOS",
+    "page": 4,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 19,
+    "name": "ColorFit Pro 6 Max",
+    "mrp": "₹9999",
+    "category": "Smartwatch",
+    "description": "1.96\" AMOLED display | AI watchfaces | Built in GPS | 9-axis motion sensor | EN1 Processor",
+    "page": 4,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 20,
+    "name": "ColorFit Pro 6 Max Titanium",
+    "mrp": "₹10999",
+    "category": "Smartwatch",
+    "description": "1.96\" AMOLED display | Titanium body | Built in GPS | 9-axis motion sensor | EN1 Processor",
+    "page": 4,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 21,
+    "name": "NoiseFit Endeavour 2",
+    "mrp": "₹7999",
+    "category": "Smartwatch",
+    "description": "1.46\" AMOLED display | 5 satellite system GPS | Scratch resistant build | AI companion | Strava integration",
+    "page": 4,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 22,
+    "name": "NoiseFit Endeavour Pro",
+    "mrp": "₹10999",
+    "category": "Smartwatch",
+    "description": "1.5\" AMOLED display | Titanium alloy bezel | Dual-band GPS | Up to 28 days battery life | Strava & Apple Health integration",
+    "page": 4,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 23,
+    "name": "Buds VS102 Neo",
+    "mrp": "₹3499",
+    "category": "Audio",
+    "description": "Up to 40 hr playtime | Compact design | Hyper Sync™ tech | Quad mic with ENC | Instacharge™",
+    "page": 5,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 24,
+    "name": "Neckband Airwave",
+    "mrp": "₹2499",
+    "category": "Audio",
+    "description": "Up to 60 hr playtime | 3 EQ modes | Low latency (up to 50ms) | Hyper Sync™ tech | 10mm driver",
+    "page": 5,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 25,
+    "name": "Buds Nero",
+    "mrp": "₹3499",
+    "category": "Audio",
+    "description": "Up to 45 hr playtime | Quad mic with ENC | Low latency (up to 40ms) | Hyper Sync™ tech | 10mm driver",
+    "page": 5,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 26,
+    "name": "Buds Evoke",
+    "mrp": "₹3499",
+    "category": "Audio",
+    "description": "Up to 40 hr playtime | Leatherite finish | Low latency (up to 55ms) | Hyper Sync™ tech | 10mm titanium driver",
+    "page": 5,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 27,
+    "name": "Buds N1 Pro",
+    "mrp": "₹4999",
+    "category": "Audio",
+    "description": "Up to 60 hr playtime | Metallic finish | ANC (up to 32dB) | Ultra Low latency | Quad mic with ENC",
+    "page": 5,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 28,
+    "name": "Buds VS102 Pro",
+    "mrp": "₹4999",
+    "category": "Audio",
+    "description": "Up to 70 hr playtime | ANC (up to 25dB) | Transparency mode | 11mm driver | Quad mic with ENC",
+    "page": 5,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 29,
+    "name": "Air Buds Pro 4",
+    "mrp": "₹5499",
+    "category": "Audio",
+    "description": "Up to 50 hr playtime | Hybrid ANC (up to 40dB) | Spatial audio | Google fast pairing | Dual device pairing",
+    "page": 5,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 30,
+    "name": "Buds R1",
+    "mrp": "₹2999",
+    "category": "Audio",
+    "description": "Up to 40 hr playtime | Quad mic with ENC | Low latency (up to 40ms) | Hyper Sync™ tech | 11mm driver",
+    "page": 5,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 31,
+    "name": "Buds Marine",
+    "mrp": "₹3999",
+    "category": "Audio",
+    "description": "Alloy case with chain | ANC up to 32dB | Quad mic with ENC | Low latency | 13mm driver",
+    "page": 6,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 32,
+    "name": "Noise Master Buds",
+    "mrp": "₹7999",
+    "category": "Audio",
+    "description": "Sound by Bose | LHDC support | Spatial audio | Google fast pairing | Adaptive ANC",
+    "page": 6,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 33,
+    "name": "Buds Air Clips",
+    "mrp": "₹3999",
+    "category": "Audio",
+    "description": "Metallic finish | Airwave™ technology | Up to 40 hr playtime | Dual device pairing | Instacharge™",
+    "page": 6,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 34,
+    "name": "Noise Pure Pods",
+    "mrp": "₹6999",
+    "category": "Audio",
+    "description": "Up to 80 hr playtime | Airwave™ technology | Quad mic with ENC | Touch controls | 16mm drivers",
+    "page": 6,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 35,
+    "name": "Airbuds 6",
+    "mrp": "₹3499",
+    "category": "Audio",
+    "description": "Up to 50 hr playtime | ANC (up to 32dB) | In-ear detection | Google fast pairing | Personalised app",
+    "page": 6,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 36,
+    "name": "Air Buds Pro 6",
+    "mrp": "₹3999",
+    "category": "Audio",
+    "description": "Premium metallic finish case | Hybrid ANC (up to 49dB) | LHDC support | Google fast pairing | In-ear detection",
+    "page": 6,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 37,
+    "name": "Airwave Max 3",
+    "mrp": "₹5499",
+    "category": "Audio",
+    "description": "Up to 70 hr playtime | Dual device pairing | Foldable design | 40mm driver | Low latency (up to 45ms)",
+    "page": 6,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 38,
+    "name": "Airwave Max XR",
+    "mrp": "₹4999",
+    "category": "Audio",
+    "description": "Up to 120 hr playtime | ANC (up to 22dB) | Spatial audio | 40mm driver | Low latency (up to 85ms)",
+    "page": 6,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 39,
+    "name": "Masterbuds Max",
+    "mrp": "₹11999",
+    "category": "Audio",
+    "description": "Sound by Bose | Up to 60 hr playtime | LHDC support | Adaptive ANC | Spatial audio",
+    "page": 6,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 40,
+    "name": "Airwave Max 4",
+    "mrp": "₹5999",
+    "category": "Audio",
+    "description": "Up to 70 hr playtime | Ultra low latency | ENC | 40mm driver | Dual device pairing",
+    "page": 6,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 41,
+    "name": "Airwave Max 5",
+    "mrp": "₹4999",
+    "category": "Audio",
+    "description": "Adaptive hybrid ANC (up to 50dB) | Up to 80 hr playtime | Premium finish | High-fidelity acoustics | 40mm driver",
+    "page": 6,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 42,
+    "name": "Air Clips 2",
+    "mrp": "₹3999",
+    "category": "Audio",
+    "description": "Airwave™ technology | Open beam design GEN 2 | Up to 40 hr playtime | Dual device pairing | Low latency",
+    "page": 6,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 43,
+    "name": "GaN Charger 30W",
+    "mrp": "₹1499",
+    "category": "Accessories",
+    "description": "Up to 50% smaller | Universally compatible | GaN technology | Premium metallic finish | Dual region compatible",
+    "page": 7,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 44,
+    "name": "GaN Charger 65W",
+    "mrp": "₹3999",
+    "category": "Accessories",
+    "description": "Up to 50% smaller | Universally compatible | GaN technology | Premium metallic finish | Dual region compatible",
+    "page": 7,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 45,
+    "name": "GaN Charger 100W",
+    "mrp": "₹4999",
+    "category": "Accessories",
+    "description": "3 C-Ports | Universally compatible | GaN technology | Premium metallic finish | Dual region compatible",
+    "page": 7,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 46,
+    "name": "Noise Air Tag",
+    "mrp": "₹2999",
+    "category": "Accessories",
+    "description": "iOS & Android compatible | Up to 1-year battery life | IPX4 splash resistance | 30m tracking range | 90 dB ring volume",
+    "page": 7,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  },
+  {
+    "id": 47,
+    "name": "100W Braided Cable",
+    "mrp": "₹1499",
+    "category": "Accessories",
+    "description": "100W output at 5A | Speed of 480 Mbps | Bend-resistant | Premium braided weave | 1 meter length",
+    "page": 7,
+    "source_pdf": "Institutional business catalogue_Feb 26.pdf"
+  }
+]
